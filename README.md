@@ -1,4 +1,58 @@
-# LedgerPoint
+<div align="center">
+
+# LEDGERPOINT
+
+### IT'S ONLY €12. WHY DOESN'T IT MATCH?
+
+**An auditable-in-process fictional finance operations case study.**
+
+[**Explore the demo**](https://ledgerpoint-finance-operations.streamlit.app/) · [**Source repository**](https://github.com/ShaikArham/ledgerpoint-finance-operations) · [**Arham's portfolio**](https://arham-bi.vercel.app/)
+
+![Project](https://img.shields.io/badge/Portfolio-Independent%20project-075d60?style=flat-square) ![Evidence](https://img.shields.io/badge/Approach-Evidence%20first-334155?style=flat-square)
+
+*Shaik Arham Saquib · Dublin, Ireland*
+
+</div>
+
+---
+
+## 01 / THE QUESTION
+
+**What happens between a transaction entering the system and a reconciled financial report?**
+
+LedgerPoint explores fictional invoices, receipts, double-entry controls, reconciliation exceptions and reporting with explicit accounting assumptions.
+
+> **The goal:** Show the reasoning behind the result, not just the interface that displays it.
+
+## 02 / AT A GLANCE
+
+**Invoices | Journal controls | Payment allocation | Bank reconciliation | Financial reporting**
+
+| Reviewer's lens | What to look for |
+| :--- | :--- |
+| **Product thinking** | The operational question and intended user journey |
+| **Engineering** | Python, Streamlit, testable finance-operations modules; separate static HTML/CSS/JS presentation. |
+| **Evidence** | Reproducible examples, explicit rules and documented boundaries |
+| **Trust** | Not regulated accounting or payroll software. The current expanded workstreams and public website have not all received independent end-to-end QA. |
+
+## 03 / FIVE-MINUTE REVIEW
+
+Start with the reviewer guide, inspect the unmatched bank transaction, follow the evidence into controls and reporting, then review the implementation boundaries.
+
+## 04 / WHAT IT DEMONSTRATES
+
+- **Problem framing:** Make the operational decision and its context explicit.
+- **Traceability:** Explain the inputs, transformations and outputs a reviewer can inspect.
+- **Responsible claims:** Separate fictional scenarios, demonstrated results and future work.
+- **Communication:** Make technical decisions understandable to both analysts and hiring managers.
+
+## 05 / IMPLEMENTATION AND REPRODUCTION
+
+The original project documentation follows below, including exact commands, metric definitions, architecture, test evidence and limitations where available. The project README remains the authoritative source for its own implementation details.
+
+---
+
+## Detailed project documentation
 
 ## New standalone website (HTML / CSS / JavaScript)
 
